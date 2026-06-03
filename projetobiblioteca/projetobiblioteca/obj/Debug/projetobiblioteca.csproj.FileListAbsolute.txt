@@ -1,0 +1,20 @@
+C:\Users\Aluno.FATECITU\source\repos\projetobiblioteca\projetobiblioteca\obj\Debug\projetobiblioteca.csproj.AssemblyReference.cache
+C:\Users\Aluno.FATECITU\source\repos\projetobiblioteca\projetobiblioteca\obj\Debug\projetobiblioteca.Form1.resources
+C:\Users\Aluno.FATECITU\source\repos\projetobiblioteca\projetobiblioteca\obj\Debug\projetobiblioteca.Properties.Resources.resources
+C:\Users\Aluno.FATECITU\source\repos\projetobiblioteca\projetobiblioteca\obj\Debug\projetobiblioteca.csproj.GenerateResource.cache
+C:\Users\Aluno.FATECITU\source\repos\projetobiblioteca\projetobiblioteca\obj\Debug\projetobiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\Aluno.FATECITU\source\repos\projetobiblioteca\projetobiblioteca\bin\Debug\projetobiblioteca.exe.config
+C:\Users\Aluno.FATECITU\source\repos\projetobiblioteca\projetobiblioteca\bin\Debug\projetobiblioteca.exe
+C:\Users\Aluno.FATECITU\source\repos\projetobiblioteca\projetobiblioteca\bin\Debug\projetobiblioteca.pdb
+C:\Users\Aluno.FATECITU\source\repos\projetobiblioteca\projetobiblioteca\obj\Debug\projetobiblioteca.exe
+C:\Users\Aluno.FATECITU\source\repos\projetobiblioteca\projetobiblioteca\obj\Debug\projetobiblioteca.pdb
+C:\Users\Aluno.FATECITU\Desktop\Trabalho BD Fabricio (richard e gabriel)\projetobiblioteca\projetobiblioteca\bin\Debug\projetobiblioteca.exe.config
+C:\Users\Aluno.FATECITU\Desktop\Trabalho BD Fabricio (richard e gabriel)\projetobiblioteca\projetobiblioteca\bin\Debug\projetobiblioteca.exe
+C:\Users\Aluno.FATECITU\Desktop\Trabalho BD Fabricio (richard e gabriel)\projetobiblioteca\projetobiblioteca\bin\Debug\projetobiblioteca.pdb
+C:\Users\Aluno.FATECITU\Desktop\Trabalho BD Fabricio (richard e gabriel)\projetobiblioteca\projetobiblioteca\obj\Debug\projetobiblioteca.csproj.AssemblyReference.cache
+C:\Users\Aluno.FATECITU\Desktop\Trabalho BD Fabricio (richard e gabriel)\projetobiblioteca\projetobiblioteca\obj\Debug\projetobiblioteca.Form1.resources
+C:\Users\Aluno.FATECITU\Desktop\Trabalho BD Fabricio (richard e gabriel)\projetobiblioteca\projetobiblioteca\obj\Debug\projetobiblioteca.Properties.Resources.resources
+C:\Users\Aluno.FATECITU\Desktop\Trabalho BD Fabricio (richard e gabriel)\projetobiblioteca\projetobiblioteca\obj\Debug\projetobiblioteca.csproj.GenerateResource.cache
+C:\Users\Aluno.FATECITU\Desktop\Trabalho BD Fabricio (richard e gabriel)\projetobiblioteca\projetobiblioteca\obj\Debug\projetobiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\Aluno.FATECITU\Desktop\Trabalho BD Fabricio (richard e gabriel)\projetobiblioteca\projetobiblioteca\obj\Debug\projetobiblioteca.exe
+C:\Users\Aluno.FATECITU\Desktop\Trabalho BD Fabricio (richard e gabriel)\projetobiblioteca\projetobiblioteca\obj\Debug\projetobiblioteca.pdb
